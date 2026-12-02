@@ -94,7 +94,7 @@
                 afficher("Merci de remplir tous les champs avec un email valide.", false);
                 return;
             }
-            if (form.access_key.value === "cd7a207b-869f-41f8-a53f-29c7cbecc07d") {
+            if (!form.access_key.value) {
                 afficher("Le formulaire n'est pas encore configuré (clé manquante).", false);
                 return;
             }
